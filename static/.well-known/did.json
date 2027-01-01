@@ -7,6 +7,11 @@
     "type": "Multikey",
     "controller": "did:web:dotpostcard.org",
     "publicKeyMultibase": "zQ3shU7d15373neSRcDvra8zS2VygmhqNkJS4BCSDqC4rsmjP"
+  }, {
+    "id": "did:web:dotpostcard.org#atproto_kem",
+    "type": "Multikey",
+    "controller": "did:web:dotpostcard.org",
+    "publicKeyMultibase": "zDnaeU2piM7XG5GzF9hgp737EZh3ZPPvbcB258qje3paQHuiT"
   }],
   "service": [{
     "id": "#atproto_pds",
